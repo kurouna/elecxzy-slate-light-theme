@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "elecxzy Slate Light Theme",
+  "description": "__MSG_appDescription__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "icons": {
+    "128": "icons/128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [67, 86, 109],
+      "frame_inactive": [67, 86, 109],
+      "background_tab": [67, 86, 109],
+      "background_tab_inactive": [67, 86, 109],
+      "tab_background_text": [237, 241, 246],
+      "tab_background_text_inactive": [237, 241, 246, 0.8],
+      "toolbar": [248, 250, 252],
+      "toolbar_text": [33, 40, 48],
+      "toolbar_button_icon": [33, 40, 48],
+      "tab_text": [33, 40, 48],
+      "bookmark_text": [33, 40, 48],
+      "omnibox_background": [237, 241, 245],
+      "omnibox_text": [33, 40, 48],
+      "ntp_background": [248, 250, 252],
+      "ntp_text": [33, 40, 48],
+      "ntp_link": [67, 86, 109],
+      "ntp_header": [67, 86, 109]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- ストアの宣伝用の画像。440x280 は promo.html、1400x560 は promo.html?marquee を、その大きさの画面で撮る -->
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { --u: 1px; width: 440px; height: 280px; position: relative; overflow: hidden; background: #F8FAFC; color: #212830; font-family: "Segoe UI", sans-serif; }
+  body.m { --u: 2px; width: 1400px; height: 560px; }
+  header { position: absolute; left: 0; top: 0; right: 0; height: calc(8 * var(--u)); background: #43566D; }
+  .t { position: absolute; left: calc(26 * var(--u)); top: calc(42 * var(--u)); }
+  .t img { width: calc(64 * var(--u)); display: block; margin-left: calc(-8 * var(--u)); }
+  .t p { font-size: calc(15 * var(--u)); opacity: .75; margin-top: calc(8 * var(--u)); }
+  .t h1 { font-size: calc(29 * var(--u)); line-height: 1.15; font-weight: 600; white-space: nowrap; }
+  .s { display: flex; margin-top: calc(16 * var(--u)); }
+  .s i { width: calc(18 * var(--u)); height: calc(18 * var(--u)); border-radius: 50%; margin-right: calc(5 * var(--u)); border: 1px solid #97A3B0; }
+  .w { position: absolute; left: calc(212 * var(--u)); top: calc(48 * var(--u)); width: 560px; border-radius: 8px; border: 1px solid #97A3B0; box-shadow: 0 8px 28px rgba(10, 16, 24, .35); }
+  .m .w { left: 500px; top: 96px; width: 1100px; }
+</style>
+<body>
+<script>if (location.search === '?marquee') document.body.className = 'm';</script>
+<img class="w" src="../screenshot-page.png" alt="">
+<header></header>
+<div class="t"><img src="icon.svg" alt=""><p>elecxzy</p><h1>Slate Light</h1><p style="margin-top:0">Theme for Chrome</p><div class="s"><i style="background:#43566D"></i><i style="background:#F8FAFC"></i><i style="background:#EDF1F5"></i><i style="background:#CFDCEA"></i><i style="background:#97A3B0"></i><i style="background:#212830"></i></div></div>
+</body>
